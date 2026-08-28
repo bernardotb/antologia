@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased scroll-smooth;
+  }
+  body {
+    @apply bg-paper text-stone-800 dark:bg-night dark:text-stone-200;
+  }
+  ::selection {
+    @apply bg-claret-200 text-claret-900 dark:bg-claret-700 dark:text-claret-50;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-stone-200/90 bg-white shadow-card dark:border-stone-800 dark:bg-stone-900/70;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border border-stone-200 bg-stone-50 px-2.5 py-0.5 text-xs font-medium text-stone-600 transition hover:border-claret-300 hover:text-claret-700 dark:border-stone-700 dark:bg-stone-800/70 dark:text-stone-300 dark:hover:border-claret-500 dark:hover:text-claret-300;
+  }
+  .label-caps {
+    @apply text-[11px] font-semibold uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-claret-700 px-4 py-2 text-sm font-semibold text-white transition hover:bg-claret-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-claret-500 disabled:cursor-not-allowed disabled:opacity-60 dark:bg-claret-600 dark:hover:bg-claret-500;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-stone-700 transition hover:border-claret-400 hover:text-claret-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-claret-500 disabled:cursor-not-allowed disabled:opacity-60 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200 dark:hover:border-claret-500 dark:hover:text-claret-300;
+  }
+  .input {
+    @apply w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-stone-900 placeholder:text-stone-400 focus:border-claret-500 focus:outline-none focus:ring-2 focus:ring-claret-500/25 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100 dark:placeholder:text-stone-500;
+  }
+  .link-accent {
+    @apply font-medium text-claret-700 underline decoration-claret-300 underline-offset-2 transition hover:text-claret-800 hover:decoration-claret-500 dark:text-claret-300 dark:decoration-claret-500 dark:hover:text-claret-200;
+  }
+}
+
+/* barra de rolagem discreta */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(120, 113, 108, 0.35) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(120, 113, 108, 0.35);
+  border-radius: 8px;
+}

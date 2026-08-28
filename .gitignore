@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# banco local (mantido no workspace para a demo, ignorado pelo git)
+prisma/dev.db
+prisma/dev.db-journal
+
+.env.local
+.DS_Store
+
+# segredos — nunca versionar
+.env

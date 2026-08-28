@@ -1,0 +1,201 @@
+﻿number,authorSection,canonicalTitle,bookPage,pdfPage,sourceDriveId,sourceStatus,appStatus,appCurrentTitle
+1,Tales,O princípio é a água (Tales),14,8,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,A água é o princípio de todas as coisas
+2,Anaximandro,O princípio é o infinito (Anaximandro),15,8,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O ápeiron: o ilimitado como origem
+3,Anaxímenes,O princípio é o ar (Anaxímenes),15,8,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,"O ar, sopro que sustenta o mundo"
+4,Heráclito,"Todos têm o lógos, mas só os despertos o sabem",18,10,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O lógos comum governa todas as coisas
+5,Heráclito,Não nos banhamos duas vezes no mesmo rio,18,10,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Pánta rhei: tudo flui
+6,Heráclito,O princípio é o fogo (ou o dinheiro),19,10,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,"Este cosmos, fogo sempre vivo"
+7,Heráclito,A guerra é pai de todas as coisas,20,11,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,EXATO,A guerra é pai de todas as coisas
+8,Pitágoras,A música é harmonia de números,22,12,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O número é a essência de todas as coisas
+9,Pitágoras,O ar é cheio de almas,23,12,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,A alma imortal migra entre corpos
+10,Parmênides,A viagem em direção à verdade,28,15,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O caminho da verdade e o caminho da opinião
+11,Parmênides,Os enganos do verbo ser,29,15,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,PARCIAL,O ser é; o não-ser não é
+12,Parmênides,Homens com duas cabeças,30,16,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,PARCIAL,Pensar e ser são o mesmo
+13,Parmênides,O olho que não vê,30,16,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,PARCIAL,"Os caracteres do ser: ingênito, imperecível, imóvel, uno"
+14,Parmênides,O ser é uma esfera bem redonda,31,16,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,EXATO,O ser é uma esfera bem redonda
+15,Zenão,O paradoxo de Zenão: o movimento não existe,32,17,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,PARCIAL,Aquiles e a tartaruga: o paradoxo do movimento
+16,Demócrito,A alma também é feita de átomos,35,18,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,Átomos e vazio
+17,Demócrito,Não há senão átomos e vazio,36,19,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_DERIVADO,Tudo ocorre por necessidade
+18,Demócrito,Como os homens inventaram a linguagem,37,19,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,A linguagem é convenção
+19,Demócrito,Como a vida nasceu do vórtice atômico,38,20,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O vórtice cósmico
+20,Protágoras,O homem é a medida de todas as coisas,42,22,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,EXATO,O homem é a medida de todas as coisas
+21,Górgias,"Nada existe, e mesmo que existisse...",45,23,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Sobre o não-ser: o tríptico do niilismo
+22,Górgias,O poder mágico das palavras,46,24,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O elogio da palavra
+23,Sócrates,A importância de saber que não se sabe,50,26,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Só sei que nada sei
+24,Sócrates,Conhece-te a ti mesmo,54,28,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,EXATO,Conhece-te a ti mesmo
+25,Sócrates,O filósofo é um parteiro de almas,57,29,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,A maiêutica: dar à luz ideias
+26,Sócrates,O filósofo deseja morrer,60,31,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,A morte: um sono ou uma travessia
+27,Platão,Como buscar o que se ignora,63,32,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,Conhecer é recordar: a anamnese
+28,Platão,Todo conhecimento é uma recordação,64,33,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,A alegoria da caverna
+29,Platão,O destino do filósofo e o mito da caverna,68,35,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,"O corpo, prisão da alma"
+30,Platão,O corpo é o obstáculo ao conhecimento,72,37,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,O mito dos andróginos
+31,Platão,Os gêneros sexuais eram três,74,38,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,A escada de Eros
+32,Platão,Quem ama deseja o que não tem,77,39,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,A loucura divina
+33,Platão,A escala de graus de Eros,80,41,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,"A Ideia do Bem, sol do conhecimento"
+34,Platão,Quando o delírio é um dom divino,83,42,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,A alma é uma biga alada
+35,Aristóteles,A filosofia nasce do assombro,85,43,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,A filosofia nasce da admiração
+36,Aristóteles,A diferença entre o homem e o animal,86,44,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,A ciência do ser enquanto ser
+37,Aristóteles,Por que a metafísica é necessária,87,44,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,As quatro causas
+38,Aristóteles,A metafísica é a ciência do ser,89,45,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,O primeiro motor imóvel
+39,Aristóteles,Ciência é conhecer as quatro causas,91,46,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,A virtude é mediania
+40,Aristóteles,A causa final é a origem dos monstros,93,47,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,A alma é a forma do corpo
+41,Aristóteles,Deus é o Motor Imóvel,95,48,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,A felicidade é atividade conforme à virtude
+42,Aristóteles,A virtude está no justo meio,97,49,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,O homem é um animal político
+43,Diógenes,"Como vivia Diógenes, denominado O Cão",101,51,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Como um cão: a virtude do despojamento
+44,Pirro,Doze argumentos contra a verdade,102,52,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Suspender o juízo: epoché e ataraxia
+45,Epicuro,O objetivo da vida feliz é o prazer,107,54,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O prazer é princípio e fim da vida feliz
+46,Os estóicos,"Vive conforme a natureza, ou seja, conforme a virtude",112,57,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,A morte nada é para nós
+47,Os estóicos,Como curar o desassossego,112,57,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,PARCIAL,A impassibilidade do sábio
+48,Os estóicos,A vantagem de ser espontâneo,115,58,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,O obstáculo torna-se o caminho
+49,Os estóicos,Olha dentro de ti: aí se encontra a fonte do bem,118,60,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,Cidadão do cosmos
+50,Plotino,A transcendência do Uno,121,61,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O Uno está além do ser
+51,Plotino,"Deus não criou o mundo, mas emanou-o",123,62,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Tudo procede do Uno por emanatio
+52,Plotino,A beleza é sempre elevação da alma,125,63,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,O êxtase: a volta da alma ao Uno
+53,Agostinho,A criação e o mistério do tempo,130,66,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,Crer para compreender
+54,Agostinho,"Se Deus é bom, quem criou o mal?",134,68,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,"O que é, pois, o tempo?"
+55,Agostinho,Uma recordação da infância: o furto das peras,136,69,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,Coração inquieto: o peso do amor
+56,Pseudo-Dionísio,Tudo aquilo que Deus não é,139,70,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Falar de Deus pelo não
+57,Anselmo,A prova ontológica da existência de Deus,140,71,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,Aquilo maior do que o qual nada pode ser pensado
+58,Tomás de Aquino,Entre fé e razão Deus não reconhece divergências,144,73,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,As cinco vias
+59,Tomás de Aquino,Duas das cinco provas da existência de Deus,145,73,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,TEMA_EXTRA,A graça não destrói a natureza
+60,Erasmo,A loucura de Cristo e a dos cristãos,148,75,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O elogio da loucura
+61,Erasmo,A responsabilidade ética pressupõe o livre-arbítrio,152,77,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,MESMO_TEMA,O livre-arbítrio
+62,Lutero,"Somente a fé, e não as obras, conduz à salvação",155,78,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,O arbítrio cativo
+63,Lutero,A vontade humana é serva de Deus ou de Satanás,158,80,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,DESLOCADO,Somente pela fé
+64,Nicolau de Cusa,Elogio da douta ignorância,161,81,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+65,Nicolau de Cusa,Conhecer é colocar em proporção,162,82,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+66,Nicolau de Cusa,Os opostos coincidem em Deus,164,83,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+67,Ficino,"O homem é copula mundi, o centro do universo",166,84,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+68,Pico della Mirandola,O homem é um camaleão,167,84,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+69,Giordano Bruno,O mundo é um grande animal,171,86,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+70,Giordano Bruno,Habitamos um dos infinitos mundos,174,88,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+71,Magos e naturalistas,A medicina microcósmica,178,90,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+72,Magos e naturalistas,As simpatias da natureza,180,91,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+73,Magos e naturalistas,O homem é um cosmo em miniatura,181,91,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+74,Magos e naturalistas,Os animais também pensam,182,92,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+75,Campanella,A mágica Cidade do Sol,186,94,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+76,Campanella,O amor entre os Solares,187,94,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+77,Campanella,A família deve ser abolida,189,95,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+78,Campanella,Um original sistema didático,190,96,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+79,Maquiavel,Existem vícios benéficos e virtudes perniciosas,193,97,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+80,Maquiavel,Quando são necessárias a crueldade e a piedade,194,98,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+81,Maquiavel,O príncipe deve saber ser tanto raposa quanto leão,195,98,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+82,Morus,Trabalhar todos para trabalhar menos,198,100,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+83,Morus,Amor e guerra entre os habitantes de Utopia,200,101,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+84,Morus,O direito à eutanásia,203,102,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+85,Galileu,A Bíblia deve ser interpretada,205,103,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+86,Galileu,A linguagem do grande livro da natureza,207,104,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+87,Galileu,Qualidades objetivas e subjetivas,209,105,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+88,Galileu,"Seria verdade, se Aristóteles não o negasse",212,107,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+89,Bacon,Estudar os erros para evitá-los,215,108,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+90,Bacon,"Indução: um saber das obras, não das palavras",217,109,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+91,Descartes,O método para raciocinar corretamente,220,111,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+92,Descartes,Dúvida hiperbólica: e se um gênio enganador...,222,112,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+93,Descartes,As verdades evidentes são intuitivas,226,114,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+94,Descartes,"Penso, logo existo",227,114,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+95,Descartes,Quando os raciocínios são concatenados,231,116,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+96,Descartes,Como demonstro a existência do meu corpo,231,116,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+97,Descartes,Um modelo hidráulico do corpo humano,233,117,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+98,Hobbes,O homem não é um animal social,236,119,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+99,Hobbes,O Estado soberano é um Deus mortal,237,119,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+100,Hobbes,O Homem = animal + racional,239,120,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+101,Pascal,Convém apostar na existência de Deus,242,122,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+102,Pascal,Não ficamos serenos dentro de um quarto,244,123,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+103,Pascal,Nada somos para o infinito,247,124,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+104,Espinosa,Deus é substância: existir não precisa de nada,251,126,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+105,Espinosa,Deus é o ser de que tudo se pode afirmar,253,127,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+106,Leibniz,Por que temos olhos?,258,130,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+107,Leibniz,Como cheguei a descobrir a Mônada,260,131,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+108,Leibniz,A Mônada é um átomo espiritual,261,131,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+109,Leibniz,Existem pequenas percepções inconscientes,262,132,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+110,Leibniz,Em cada gota existe um jardim cheio de plantas,264,133,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+111,Leibniz,Vivemos no melhor dos mundos possíveis,266,134,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+112,Leibniz,O Grande Relojoeiro ou a harmonia preestabelecida,267,134,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+113,Locke,A mente é uma folha em branco,269,135,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+114,Locke,A mente não inventa ideias,272,137,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+115,Locke,As palavras são sinais das ideias,275,138,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+116,Locke,A primeira sociedade foi entre marido e mulher,275,138,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+117,Locke,Propriedade privada e divisão de poderes,276,139,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+118,Locke,A tolerância e os seus limites,277,139,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+119,Berkeley,A matéria? Não existe: é uma ideia da mente,281,141,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+120,Hume,Observemos duas bolas de bilhar...,287,144,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+121,Hume,O que é substância? Um feixe de percepções,290,146,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+122,Hume,As escolhas morais fundam-se no sentimento,292,147,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+123,Voltaire,"A discórdia é a peste, a tolerância, o remédio",296,149,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+124,Voltaire,"Contra os fanáticos, a risada",298,150,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+125,Voltaire,Como Candido foi expulso do Belo Castelo,299,150,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+126,Rousseau,"Nas mãos do homem, tudo degenera",303,152,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+127,Rousseau,"O homem, nascido livre, está acorrentado",305,153,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+128,Rousseau,"A vontade geral, e não a da maioria",307,154,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+129,Rousseau,A superioridade do homem selvagem,309,155,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+130,Rousseau,As palavras para dizer: “Eu te amo”,315,158,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+131,Condillac,Imagina ser uma estátua...,317,159,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+132,Condillac,"Para conhecer o mundo, basta tocá-lo",318,160,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+133,Kant,O céu estrelado e a lei moral,322,162,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+134,Kant,O tribunal da razão,323,162,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+135,Kant,Uma revolução na filosofia do conhecimento,323,162,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+136,Kant,A mente deve criticar a si mesma,325,163,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+137,Kant,A diferença entre juízos analíticos e sintéticos,326,164,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+138,Kant,Espaço e tempo: esquemas mentais,328,165,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+139,Kant,Existe um a priori em toda sensação,329,165,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+140,Kant,A existência de Deus nunca poderá ser provada,330,166,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+141,Kant,O imperativo categórico em quatro casos concretos,331,166,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+142,Kant,"Um furacão é belo? Não, é sublime",335,168,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+143,Kant,A paz é possível?,336,169,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+144,Kant,Por uma constituição republicana mundial,337,169,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+145,Fichte,Cada Eu se põe a si mesmo,340,171,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+146,Fichte,É o Eu que determina o que não é,341,171,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+147,Fichte,Quando o Eu encontra o não Eu,342,172,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+148,Fichte,O intelectual tem uma missão,343,172,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+149,Fichte,Dogmatismo ou idealismo? Depende do caráter,344,173,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+150,Fichte,A primazia do povo alemão,346,174,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+151,Schelling,A matéria é vida adormecida,349,175,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+152,Schelling,"A natureza não o sabe, mas é inteligente",350,176,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+153,Schelling,A arte é a revelação filosófica nos objetos,350,176,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+154,Hegel,A filosofia sempre chega tarde demais,354,178,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+155,Hegel,O real é racional e o racional é real,354,178,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+156,Hegel,Tudo aquilo que dizemos finito não existe,356,179,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+157,Hegel,"Tudo se afirma, se nega, se supera",359,180,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+158,Hegel,O Absoluto também está em devir,360,181,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+159,Hegel,A filosofia explica o que a religião representa,361,181,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+160,Hegel,Quando a consciência era infeliz,361,181,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+161,Hegel,A guerra é a saúde dos povos,363,182,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+162,Hegel,O Estado é uma família em ponto grande,365,183,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+163,Feuerbach,Quem criou Deus? O homem,367,184,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+164,Feuerbach,De homens que creem a homens que pensam,369,185,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+165,Schopenhauer,O que é o mundo? Uma representação minha,372,187,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+166,Schopenhauer,Talvez a vida seja um sonho muito longo,374,188,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+167,Schopenhauer,Por que se vive? Para continuar a viver,375,188,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+168,Schopenhauer,Não existe amor sem sexo,376,189,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+169,Schopenhauer,A única solução é esquecer que se existe,378,190,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+170,Kierkegaard,“Aquele indivíduo”: um ótimo epitáfio,382,192,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+171,Kierkegaard,O sedutor é o instante fugaz,383,192,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+172,Kierkegaard,O desespero do homem ético,384,193,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+173,Kierkegaard,Somente anjos e animais não conhecem a angústia,384,193,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+174,Kierkegaard,Abraão: profeta ou assassino?,387,194,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+175,Comte,As ciências na era do pensar positivo,391,196,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+176,Marx,A história é luta de classes,395,198,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+177,Marx,O movimento que abole o estado de coisas existente,400,201,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+178,Nietzsche,Apolo e Dionísio: o sonho e a embriaguez,406,204,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+179,Nietzsche,Aos milhões se ajoelharão no pó...,408,205,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+180,Nietzsche,Sócrates? Um homem muito doente,410,206,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+181,Nietzsche,A moral dos vencedores e dos perdedores,411,206,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+182,Nietzsche,Deus está morto. Nós o matamos!,414,208,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+183,Nietzsche,O Super-Homem é o sentido da terra,416,209,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+184,Nietzsche,Viver como se tudo tivesse que retornar,419,210,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+185,Freud,O caso de Ana O.,421,211,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+186,Freud,O sonho é satisfação do desejo,423,212,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+187,Freud,O complexo de Édipo,425,213,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+188,Freud,A paz é possível? O debate com Einstein,426,214,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+189,Bergson,O tempo da vida é a duração do presente,433,217,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+190,Bergson,Entre passado e futuro está o corpo,434,218,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+191,Bergson,Evolução não significa progresso,435,218,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+192,Bergson,A inteligência não explica a vida,436,219,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+193,Bergson,A intuição é o instinto da inteligência,438,220,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+194,Peirce e James,Como estabelecemos as nossas crenças,441,221,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+195,Peirce e James,O significado de uma ideia é a sua consequência,444,223,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+196,Croce,Todo homem é um compêndio de história,450,226,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+197,Croce,O desenvolvimento do espírito é circular,452,227,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+198,Husserl,"Faça epoché, coloque o mundo entre parênteses",456,229,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+199,Husserl,O mundo da vida,457,229,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
+200,Husserl,Quando a ciência produz não senso,459,230,17u557WvrbUiZkACT5dNm2HcfVeRzBzsT,VERIFICADO_VISUALMENTE,AUSENTE_NO_APP,
